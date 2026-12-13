@@ -1,0 +1,52 @@
+{
+  "atomdTheme": 2,
+  "cssVars": {
+    "theme": {
+      "window-material": "sidebar",
+      "surface-window": "transparent",
+      "surface-sidebar": "transparent",
+      "surface-dock": "transparent",
+      "seam-sidebar": "transparent",
+      "seam-tabbar": "transparent",
+      "seam-split": "transparent",
+      "tab-place": "window",
+      "tab-shape": "float",
+      "page-inset": "8px",
+      "page-radius": "12px",
+      "pane-gap": "8px",
+      "pane-radius": "12px",
+      "shadow-page": "0 1px 2px 0 color-mix(in srgb, var(--popover-shadow) 8%, transparent), 0 8px 24px -12px color-mix(in srgb, var(--popover-shadow) 18%, transparent)",
+      "tab-height": "28px",
+      "tab-radius": "8px",
+      "radius": "0.75rem"
+    },
+    "light": {
+      "background": "#fcfcfd",
+      "foreground": "#18181b",
+      "muted-foreground": "#6e6e76",
+      "primary": "#0a84ff",
+      "border": "color-mix(in srgb, #000000 8%, transparent)",
+      "surface-page": "color-mix(in srgb, #ffffff 78%, transparent)",
+      "page-edge": "color-mix(in srgb, #ffffff 70%, transparent)",
+      "pane-edge": "color-mix(in srgb, #ffffff 70%, transparent)",
+      "sidebar-selected": "color-mix(in srgb, #000000 7%, transparent)",
+      "sidebar-accent": "color-mix(in srgb, #000000 4%, transparent)",
+      "tab-active": "color-mix(in srgb, #ffffff 72%, transparent)",
+      "tab-hover": "color-mix(in srgb, #ffffff 40%, transparent)"
+    },
+    "dark": {
+      "background": "#1c1c1e",
+      "foreground": "#f4f4f5",
+      "muted-foreground": "#98989f",
+      "primary": "#0a84ff",
+      "border": "color-mix(in srgb, #ffffff 9%, transparent)",
+      "surface-page": "color-mix(in srgb, #1c1c1e 78%, transparent)",
+      "page-edge": "color-mix(in srgb, #ffffff 10%, transparent)",
+      "pane-edge": "color-mix(in srgb, #ffffff 10%, transparent)",
+      "sidebar-selected": "color-mix(in srgb, #ffffff 12%, transparent)",
+      "sidebar-accent": "color-mix(in srgb, #ffffff 6%, transparent)",
+      "tab-active": "color-mix(in srgb, #ffffff 14%, transparent)",
+      "tab-hover": "color-mix(in srgb, #ffffff 8%, transparent)"
+    }
+  }
+}

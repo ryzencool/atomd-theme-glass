@@ -1,0 +1,20 @@
+{
+  "id": "theme-glass",
+  "name": "Glass theme",
+  "version": "1.0.0",
+  "minAtomdVersion": "1.7.0",
+  "description": "Translucent glass: the window shows through the sidebar, with soft cards and system blue.",
+  "author": "atomd",
+  "api": 1,
+  "contributes": {
+    "themes": [
+      {
+        "id": "glass",
+        "name": "Glass",
+        "path": "themes/glass.json"
+      }
+    ]
+  },
+  "icon": "icon.svg",
+  "repo": "ryzencool/atomd-theme-glass"
+}
