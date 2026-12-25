@@ -1,9 +1,17 @@
 {
   "id": "theme-glass",
-  "name": "Glass theme",
-  "version": "1.0.0",
+  "name": {
+    "en": "Glass theme",
+    "zh-CN": "Glass 主题",
+    "zh-TW": "Glass 主題"
+  },
+  "version": "1.0.1",
   "minAtomdVersion": "1.7.0",
-  "description": "Translucent glass: the window shows through the sidebar, with soft cards and system blue.",
+  "description": {
+    "en": "Translucent glass: the window shows through the sidebar, with soft cards and system blue.",
+    "zh-CN": "半透明玻璃：侧边栏透出窗口背后的画面，配柔和的卡片和系统蓝。",
+    "zh-TW": "半透明玻璃：側邊欄透出視窗背後的畫面，配柔和的卡片和系統藍。"
+  },
   "author": "atomd",
   "api": 1,
   "contributes": {

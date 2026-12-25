@@ -1,5 +1,7 @@
 # Glass for atomd
 
+[简体中文](README.zh-CN.md)
+
 Translucent glass: the window shows through the sidebar, with soft cards and system blue.
 
 ![Glass, light](previews/light.png)
